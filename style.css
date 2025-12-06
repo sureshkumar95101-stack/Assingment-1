@@ -1,0 +1,66 @@
+*
+{
+    margin: 0;
+    padding:0;
+}
+body
+{
+background-color: beige;
+font-family: 'Times New Roman', Times, Serif;
+
+}
+header
+{
+    background-color: rgb(19, 55, 122);
+    color: white;
+    text-align: center;
+
+}
+nav {
+    background-color: rgb(79, 219, 79);
+    color: white;
+    padding: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+nav a:hover{
+    color: orangered;
+    text-decoration: underline;
+}
+#about_sec
+{
+    padding: 40px 20px;
+}
+#short h1
+{
+    color: brown;
+}
+#projects_sec
+{
+    padding: 30px 20px;
+    display: flex;
+    /* yaxis x-axis */
+}
+#sd1,#sd2,#sd3
+{
+    background-color: aquamarine;
+    border: 1px solid red;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px;
+}
+#sd1:hover,#sd2:hover,#sd3:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#title
+{
+    padding: 30px;
+}
+#tit
+{
+    color: #b40766;
+}
